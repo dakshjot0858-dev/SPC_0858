@@ -1,3 +1,12 @@
+// Aim:
+// To write and execute a C program to accept the student's name, age, and marks in three
+// subjects and display the details in a formatted manner.
+
+// Concept Used:
+//  Format specifiers such as %s, %d, and %.2f
+//  Input and Output operations.
+
+// Program:
 #include <stdio.h>
 int main()
 {
@@ -17,12 +26,12 @@ int main()
  scanf("%f", &english);
  total = maths + science + english;
  percentage = total / 3.0f;
-printf("\n========== STUDENT DETAILS ==========\n");
+ printf("\n========== STUDENT DETAILS ==========\n");
  printf("%-15s : %s\n", "Name", name);
  printf("%-15s : %d years\n", "Age", age);
  printf("%-15s : %.2f\n", "Mathematics", maths);
  printf("%-15s : %.2f\n", "Science", science);
-printf("%-15s : %.2f\n", "English", english);
+ printf("%-15s : %.2f\n", "English", english);
  printf("%-15s : %.2f\n", "Total", total);
  printf("%-15s : %.2f%%\n", "Percentage", percentage);
  printf("=====================================\n");

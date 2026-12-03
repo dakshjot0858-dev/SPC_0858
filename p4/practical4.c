@@ -1,3 +1,12 @@
+// Aim:
+// To declare variables and constants of different data types, assign values to them, and
+// display their values.
+
+// Concept Used:
+//  Variable Declaration
+//  Different data types
+
+// Program:
 #include <stdio.h>
 #define COLLEGE_CODE 101
 int globalValue = 100;
@@ -11,6 +20,7 @@ int main(void)
  printf("College code : %d\n", COLLEGE_CODE);
  printf("Age : %d\n", age);
  printf("Percentage : %.2f\n", percentage);
+ 
  printf("Grade : %c\n", grade);
  printf("Maximum marks : %d\n", MAX_MARKS);
 
@@ -21,7 +31,8 @@ int main(void)
 
  int student_count = 30;
  float average_marks = 78.25f;
-printf("Student count : %d\n", student_count);
-printf("Average marks : %.2f\n", average_marks);
+ printf("Student count : %d\n", student_count);
+
+ printf("Average marks : %.2f\n", average_marks);
  return 0;
 }
